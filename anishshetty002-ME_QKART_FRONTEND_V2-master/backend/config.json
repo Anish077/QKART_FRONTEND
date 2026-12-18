@@ -1,0 +1,5 @@
+{
+    "jwtSecret": "DevSecretApp",
+    "port": 8082
+}
+  
